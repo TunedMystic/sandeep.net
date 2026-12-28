@@ -2,6 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://sandeep.net/posts/ready-to-launch/</loc>
+    <lastmod>2023-04-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sandeep.net/tags/launching/</loc>
+    <lastmod>2023-04-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sandeep.net/</loc>
+    <lastmod>2023-04-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sandeep.net/tags/</loc>
+    <lastmod>2023-04-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sandeep.net/posts/</loc>
+    <lastmod>2023-04-05T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://sandeep.net/posts/deploy-to-dokku/</loc>
     <lastmod>2021-01-01T00:00:00+00:00</lastmod>
   </url><url>
@@ -9,15 +24,6 @@
     <lastmod>2021-01-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://sandeep.net/tags/dokku/</loc>
-    <lastmod>2021-01-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://sandeep.net/</loc>
-    <lastmod>2021-01-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://sandeep.net/posts/</loc>
-    <lastmod>2021-01-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://sandeep.net/tags/</loc>
     <lastmod>2021-01-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://sandeep.net/tags/async/</loc>
@@ -28,9 +34,5 @@
   </url><url>
     <loc>https://sandeep.net/posts/python-async-example/</loc>
     <lastmod>2020-01-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://sandeep.net/about/</loc>
-  </url><url>
-    <loc>https://sandeep.net/contact/</loc>
   </url>
 </urlset>
