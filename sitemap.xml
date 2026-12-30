@@ -2,19 +2,34 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://sandeep.net/tags/ai/</loc>
+    <lastmod>2026-12-30T03:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sandeep.net/posts/what-you-pay-an-engineer-for/</loc>
+    <lastmod>2026-12-30T03:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sandeep.net/</loc>
+    <lastmod>2026-12-30T03:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sandeep.net/tags/</loc>
+    <lastmod>2026-12-30T03:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sandeep.net/posts/</loc>
+    <lastmod>2026-12-30T03:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sandeep.net/tags/running-costs/</loc>
+    <lastmod>2026-12-30T02:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sandeep.net/posts/software-running-costs/</loc>
+    <lastmod>2026-12-30T02:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://sandeep.net/posts/what-ai-is-good-at/</loc>
+    <lastmod>2026-11-18T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://sandeep.net/posts/ready-to-launch/</loc>
     <lastmod>2023-04-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://sandeep.net/tags/launching/</loc>
-    <lastmod>2023-04-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://sandeep.net/</loc>
-    <lastmod>2023-04-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://sandeep.net/tags/</loc>
-    <lastmod>2023-04-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://sandeep.net/posts/</loc>
     <lastmod>2023-04-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://sandeep.net/posts/deploy-to-dokku/</loc>

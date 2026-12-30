@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What AI is good at in a real product, and what it isn&#39;t | sandeep.net</title>
+<meta name="description" content="How to tell where it helps, and where regular code does it better.">
+<link rel="canonical" href="https://sandeep.net/posts/what-ai-is-good-at/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://sandeep.net/posts/what-ai-is-good-at/">
+<meta property="og:title" content="What AI is good at in a real product, and what it isn&#39;t">
+<meta property="og:description" content="How to tell where it helps, and where regular code does it better.">
+<meta property="og:image" content="https://sandeep.net/img/what-ai-is-good-at/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F5F4F2">
+<link rel="icon" type="image/png" href="/img/bear-icon.png">
+<link rel="apple-touch-icon" href="/img/bear.jpg">
+<link rel="preload" href="/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.e86848e119205e9bed80cecc0dc8096776a9333fcf0c9b26d92b91a8f8136775.css">
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+
+<header class="wide"><div class="top">
+  <a href="/" aria-label="Sandeep, home"><img class="bear" src="/img/bear.jpg" width="50" height="50" alt=""></a>
+  <nav aria-label="Main">
+    <a href="/#about">About me</a><a href="/posts/">Writing</a>
+  </nav>
+  <a class="button" href="https://www.linkedin.com/in/tunedmystic"><svg width="20" height="19" viewBox="0 0 20 19" aria-hidden="true"><path d="M3 1H17A2 2 0 0 1 19 3V12A2 2 0 0 1 17 14H9L4.5 18V14H3A2 2 0 0 1 1 12V3A2 2 0 0 1 3 1Z" fill="currentColor"/><path d="M5.5 5.5H14.5M5.5 9.3H11" stroke="var(--in)" stroke-width="1.8" stroke-linecap="round"/></svg>Message me</a>
+
+  <details class="menu">
+    <summary aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="open" d="M3.5 6.5H20.5M3.5 12H20.5M3.5 17.5H20.5"/><path class="close" d="M5.5 5.5L18.5 18.5M18.5 5.5L5.5 18.5"/></svg></summary>
+    <nav aria-label="Menu" onclick="this.parentNode.open = false">
+      <a href="/#about">About me</a><a href="/posts/">Writing</a>
+    </nav>
+  </details>
+</div></header>
+
+
+<main id="main">
+
+
+<div class="wide">
+<div class="opening with-photo">
+  <div>
+    <a class="go back" href="/posts/"><svg class="arrow" viewBox="0 0 20 18" aria-hidden="true"><path d="M2 9H16M10.5 3L16.5 9L10.5 15" fill="none" stroke="#D6174B" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg>All posts</a>
+    
+
+<h1 class="duo">What AI is good at in a real product, <b>and what it isn&#39;t.</b></h1>
+
+    <p class="intro">How to tell where it helps, and where regular code does it better.</p>
+    <p class="when"><time datetime="2026-11-18">November 18, 2026</time><span aria-hidden="true">·</span><span>3 minute read</span></p>
+  </div>
+  
+  <figure class="shot">
+    <img src="/img/what-ai-is-good-at/lede.jpg" width="960" height="720" alt="Orange robot arms working along a factory line">
+    <figcaption>Photo by <a href="https://unsplash.com/photos/a-factory-filled-with-lots-of-orange-machines-8gr6bObQLOI">Simon Kadula</a></figcaption>
+  </figure>
+  
+</div>
+
+<article class="text">
+
+
+<p>I build products that use AI. The same question comes up every time: should AI do this part, or should regular code?</p>
+<p>A demo won't tell you, because a demo makes AI look good at everything. You find out when people use it every day, in a hurry, with messy information and nobody watching.</p>
+<h2 id="its-good-at-making-sense-of-a-mess">It's good at making sense of a mess</h2>
+<p>Give AI a two-hour video, a long report or a month of customer messages, and it can hand you the short version. The original is still there for anyone who wants to check. It also copes with the way people really type. They write dates five different ways, misspell names and put the phone number in the wrong box, and AI deals with that better than a long list of rules does.</p>
+<p>It can work out what someone means, too. A customer types &quot;my heat is out&quot; and gets the page called &quot;Furnace repairs&quot;, which a search that only matches words would miss. And it writes a decent first draft. A reply, a caption or a product description is quicker to fix than to start from nothing, as long as a person reads it before it goes out.</p>
+<h2 id="its-bad-at-being-certain">It's bad at being certain</h2>
+<p>AI can be wrong and sound completely sure of itself. It can also give you two different answers to the same question. That's fine for a suggestion, but not for a medicine dose, a legal deadline or a customer's balance. Prices, totals and stock counts should come from regular code, which gives the same answer every time and costs almost nothing to run. So should any rule that has to apply to everyone in the same way.</p>
+<p>It also shouldn't have the last word about people. When it's a question of who gets the refund, who gets the interview or who gets locked out, AI can gather the facts. A person should make the decision, and be able to explain why.</p>
+<h2 id="how-to-tell-which-one-you-need">How to tell which one you need</h2>
+<p>Start by asking what happens if it's wrong. If someone can shrug and try again, AI is a good fit. Then ask how quickly a person can check the answer, because if checking takes as long as doing the work, you haven't saved anything. Last, ask whether regular code could do it. If it can, use that. It's faster, cheaper and easier to fix.</p>
+<p>Often the best answer is both. AI reads a messy email and works out that the customer wants to know where their order is. Regular code looks up the order and gets the date. Each one does the part it's good at.</p>
+<h2 id="plan-for-the-wrong-answers">Plan for the wrong answers</h2>
+<p>AI will get some things wrong, so build for that from the start. Show where an answer came from. Make it easy to change or undo. Keep a person between AI and anything you can't take back, like sending a message or moving money.</p>
+<p>The best AI features are often the quiet ones. They do one dull job well, and they leave the decisions to you.</p>
+
+<div class="after">
+  <ul class="tags" aria-label="Tags"><li><a href="/tags/ai/">AI</a></li></ul>
+  <a class="go" href="https://x.com/intent/post?text=What&#43;AI&#43;is&#43;good&#43;at&#43;in&#43;a&#43;real&#43;product%2C&#43;and&#43;what&#43;it&#43;isn%27t&amp;url=https%3A%2F%2Fsandeep.net%2Fposts%2Fwhat-ai-is-good-at%2F&amp;via=tunedmystic">Share on X <svg class="arrow" viewBox="0 0 20 18" aria-hidden="true"><path d="M2 9H16M10.5 3L16.5 9L10.5 15" fill="none" stroke="#D6174B" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div>
+</article>
+
+
+
+<section class="next">
+  <div class="head"><h2 class="duo">Read <b>next.</b></h2><a class="go" href="/posts/">All posts <svg class="arrow" viewBox="0 0 20 18" aria-hidden="true"><path d="M2 9H16M10.5 3L16.5 9L10.5 15" fill="none" stroke="#D6174B" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <ul class="rows"><li><a href="/posts/ready-to-launch/">
+  <img src="/img/ready-to-launch/lede.jpg" width="138" height="104" alt="" loading="lazy">
+  <div><h3>How I know something is ready to launch</h3><p>The list I go through every time.</p></div>
+  <time datetime="2023-04-05">April 2023</time>
+  <svg class="arrow" viewBox="0 0 20 18" aria-hidden="true"><path d="M2 9H16M10.5 3L16.5 9L10.5 15" fill="none" stroke="#D6174B" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a></li>
+<li><a href="/posts/deploy-to-dokku/">
+  <img src="/img/deploy-to-dokku/lede.jpg" width="138" height="104" alt="" loading="lazy">
+  <div><h3>Deploy to Dokku in 10 steps</h3><p>How to make deployments easy with Dokku.</p></div>
+  <time datetime="2021-01-01">January 2021</time>
+  <svg class="arrow" viewBox="0 0 20 18" aria-hidden="true"><path d="M2 9H16M10.5 3L16.5 9L10.5 15" fill="none" stroke="#D6174B" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a></li>
+</ul>
+</section>
+
+</div>
+
+</main>
+
+<div class="ending" id="contact"><div class="wide">
+  <div>
+    <h2>Let's build<br>your product.</h2>
+    <p>Send me a few lines. I'll tell you if I can help, and how I'd start. I take on one project at a time, at a price we agree on first.</p>
+    <a class="button light" href="https://www.linkedin.com/in/tunedmystic"><svg width="20" height="19" viewBox="0 0 20 19" aria-hidden="true"><path d="M3 1H17A2 2 0 0 1 19 3V12A2 2 0 0 1 17 14H9L4.5 18V14H3A2 2 0 0 1 1 12V3A2 2 0 0 1 3 1Z" fill="currentColor"/><path d="M5.5 5.5H14.5M5.5 9.3H11" stroke="var(--in)" stroke-width="1.8" stroke-linecap="round"/></svg>Message me</a>
+
+  </div>
+  <div class="done"><svg viewBox="0 0 400 430" role="img" aria-label="The finished bear app"><g transform="translate(34 60) rotate(9 150 210)"><rect x="2.5" y="2.5" width="295" height="415" rx="18" fill="#fff" stroke="#0B0B0D" stroke-width="5"/><rect x="24" y="24" width="252" height="222" rx="12" fill="#D99F77" /><g transform="translate(19.3 1.3) scale(0.33)"><path d="M566.0 185.4L557.0 186.1L548.0 187.2L539.0 189.1L530.0 191.4L521.0 194.3L512.0 197.8L503.0 202.3L494.0 208.3L485.0 211.0L476.0 209.0L467.0 206.6L458.0 204.8L449.0 203.2L440.0 201.8L431.0 200.4L422.0 199.4L413.0 199.0L404.0 199.0L395.0 199.0L386.0 199.0L377.0 199.9L368.0 200.0L359.0 200.0L350.0 200.8L341.0 201.2L332.0 202.2L323.0 203.4L314.0 204.9L305.0 206.4L296.0 208.4L287.0 210.6L278.0 213.0L269.0 215.7L260.0 218.7L251.0 219.4L242.0 215.3L233.0 212.1L224.0 210.2L215.0 209.1L206.0 209.4L197.0 210.6L188.0 212.2L179.0 214.4L170.0 217.2L161.0 220.8L152.0 225.4L143.0 231.8L134.1 240.0L126.7 249.0L121.0 258.0L116.3 267.0L113.0 276.0L110.4 285.0L109.0 294.0L108.0 303.0L108.6 312.0L110.1 321.0L112.8 330.0L116.3 339.0L121.3 348.0L128.2 357.0L137.0 365.9L146.0 373.0L155.0 379.0L160.0 386.0L158.7 395.0L155.3 404.0L152.3 413.0L150.0 422.0L148.0 431.0L146.4 440.0L146.0 449.0L146.0 458.0L145.6 467.0L146.1 476.0L147.4 485.0L148.9 494.0L150.2 503.0L152.7 512.0L156.2 521.0L159.6 530.0L164.2 539.0L170.0 548.0L176.2 557.0L183.1 566.0L192.0 575.0L201.0 582.3L210.0 588.0L219.0 593.2L228.0 598.2L237.0 601.5L246.0 604.7L255.0 607.4L264.0 609.8L273.0 612.2L282.0 614.6L291.0 616.4L300.0 617.8L309.0 618.9L318.0 620.2L327.0 622.1L336.0 623.2L345.0 624.1L354.0 625.0L363.0 625.0L372.0 625.0L381.0 624.9L390.0 624.0L399.0 623.1L408.0 622.9L417.0 622.0L426.0 621.1L435.0 620.4L444.0 619.4L453.0 618.1L462.0 617.8L471.0 616.9L480.0 615.6L489.0 614.8L498.0 613.6L507.0 612.2L516.0 610.4L525.0 608.8L534.0 607.4L543.0 605.6L552.0 603.9L561.0 601.5L570.0 599.9L579.0 597.5L588.0 593.8L597.0 590.6L606.0 586.6L615.0 581.6L624.0 576.0L633.0 569.6L641.8 562.0L649.4 553.0L656.0 544.0L661.6 535.0L666.6 526.0L671.7 517.0L675.8 508.0L679.0 499.0L681.4 490.0L683.2 481.0L684.0 472.0L683.8 463.0L682.3 454.0L679.4 445.0L675.8 436.0L672.4 427.0L670.0 418.0L669.0 409.0L668.6 400.0L667.6 391.0L666.2 382.0L664.4 373.0L662.1 364.0L659.7 355.0L656.2 346.0L652.5 337.0L653.3 328.0L658.7 319.0L662.8 310.0L665.6 301.0L667.9 292.0L669.0 283.0L669.0 274.0L667.9 265.0L666.4 256.0L663.6 247.0L659.8 238.0L655.0 229.0L648.8 220.0L641.0 211.1L632.0 204.0L623.0 198.8L614.0 194.3L605.0 190.7L596.0 188.1L587.0 186.4L578.0 185.2L569.0 185.1Z" fill="#FFEFE0"/><path d="M447.0 439.3L445.0 440.0L443.0 441.0L441.0 442.3L439.3 444.0L438.3 446.0L438.0 448.0L437.3 450.0L437.3 452.0L438.0 454.0L438.3 456.0L439.3 458.0L441.0 460.0L443.0 462.0L445.0 463.7L447.0 464.7L449.0 465.3L451.0 466.3L452.4 468.0L451.0 470.0L449.0 471.3L447.0 472.7L445.0 473.8L443.0 474.7L441.0 475.0L439.0 475.7L437.0 476.0L435.0 476.0L433.0 476.0L431.0 475.3L429.0 475.0L427.0 475.0L425.0 474.6L423.4 476.0L424.0 478.0L426.0 479.0L428.0 479.0L430.0 479.7L432.0 480.0L434.0 480.0L436.0 480.0L438.0 480.0L440.0 479.7L442.0 479.0L444.0 478.7L446.0 478.0L448.0 477.2L450.0 476.0L452.0 474.7L454.0 473.0L456.0 471.4L458.0 472.0L460.0 473.3L462.0 474.7L464.0 475.8L466.0 476.7L468.0 477.0L470.0 477.7L472.0 478.0L474.0 478.0L476.0 478.0L478.0 477.7L480.0 477.0L482.0 476.3L484.0 475.7L486.0 474.7L487.0 473.0L486.7 471.3L485.0 471.0L483.0 471.3L481.0 472.2L479.0 473.0L477.0 473.3L475.0 474.0L473.0 474.0L471.0 473.7L469.0 473.0L467.0 472.2L465.0 471.2L463.0 470.0L461.0 468.7L459.4 467.0L460.0 465.0L462.0 463.0L464.0 461.0L465.3 459.0L466.7 457.0L467.7 455.0L468.3 453.0L469.0 451.0L469.0 449.0L468.7 447.0L468.0 445.0L467.0 443.0L465.0 441.0L463.0 440.0L461.0 440.0L459.0 439.3L457.0 439.0L455.0 439.0L453.0 439.0L451.0 439.0L449.0 439.0ZM380.0 423.3L378.0 424.3L376.0 426.0L374.8 428.0L374.0 430.0L374.0 432.0L374.0 434.0L374.3 436.0L375.3 438.0L377.0 440.0L379.0 441.7L381.0 442.7L383.0 443.0L385.0 443.0L387.0 443.0L389.0 442.7L391.0 441.0L393.0 439.0L394.0 437.0L394.0 435.0L394.0 433.0L394.0 431.0L393.7 429.0L392.0 427.0L390.0 425.3L388.0 424.0L386.0 423.0L384.0 423.0L382.0 423.0ZM502.0 419.3L500.0 420.0L498.0 420.3L496.0 421.3L494.3 423.0L493.3 425.0L492.7 427.0L492.0 429.0L492.3 431.0L493.0 433.0L494.0 435.0L496.0 436.7L498.0 438.0L500.0 439.0L502.0 439.0L504.0 439.0L506.0 439.0L508.0 438.2L510.0 437.0L511.7 435.0L512.0 433.0L512.0 431.0L512.7 429.0L512.2 427.0L511.2 425.0L510.0 423.0L508.0 421.7L506.0 420.3L504.0 419.3Z" fill="#1B1B1B"/></g><rect x="24" y="268" width="150" height="17" rx="8.5" fill="#333" /><rect x="24" y="300" width="240" height="9" rx="4.5" fill="#CFCBC5" /><rect x="24" y="319" width="204" height="9" rx="4.5" fill="#CFCBC5" /><rect x="24" y="350" width="140" height="44" rx="9" fill="#23885A" /><path d="M83 372L91 380L106 364" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g fill="none" stroke="#F6CF45" stroke-width="11" stroke-linecap="round"><path d="M282.7 -16.4L285.3 -46.2"/><path d="M305.7 -5.7L337.5 -37.5"/><path d="M316.4 17.3L346.2 14.7"/></g></g></svg>
+</div>
+</div></div>
+
+<footer><div class="wide">
+  <div class="columns">
+    <div>
+      <a class="home" href="/"><img class="bear" src="/img/bear.jpg" width="56" height="56" alt="">Sandeep</a>
+      <p>Building good things<br>at <b>Jadoo Studios</b>.</p>
+    </div>
+    <div>
+      <h2>Look around</h2>
+      <ul>
+        <li><a href="/#made">Projects</a></li>
+        <li><a href="/#about">About me</a></li>
+        <li><a href="/posts/">Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Good to know</h2>
+      <ul>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="last">
+    <p>© 2026 Sandeep Jadoonanan</p>
+    <div class="icons">
+      <a href="https://github.com/TunedMystic" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+      <a href="https://www.linkedin.com/in/tunedmystic" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+      <a href="https://x.com/tunedmystic" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+    </div>
+  </div>
+</div></footer>
+
+</body>
+</html>
