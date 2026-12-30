@@ -1,5 +1,5 @@
 /* sandeep.net: one stylesheet for every page.
-   Colors have jobs: blue is for section headings, pomegranate for arrows and links, yellow for shine and the footer,
+   Colors have jobs: pomegranate is for section headings, arrows and links, yellow for shine and the footer,
    sand for the parts about Sandeep. Everything else stays white, gray or dark. */
 
 @font-face { font-family: Gabarito; src: url("/fonts/gabarito.woff2") format("woff2"); font-weight: 800; font-display: swap; }
@@ -10,14 +10,13 @@
   --text: #33364A;    /* reading text */
   --soft: #55586B;    /* smaller text */
   --gray: #6C6E7F;    /* first half of a heading */
-  --blue: #1B6C87;    /* second half of a heading */
   --paper: #F5F4F2;   /* page background */
   --line: #DDDAD4;    /* thin borders */
   --sand: #F9EDD6;
   --night: #262750;
   --green: #1F7A4D;
   --yellow: #F6CF45;
-  --pomegranate: #D6174B;
+  --pomegranate: #D92757;  /* the one accent: second half of a heading, arrows, links */
   --display: Gabarito, "Helvetica Neue", Arial, sans-serif;
   --settle: cubic-bezier(.16, 1, .3, 1);
   --drift: cubic-bezier(.37, 0, .63, 1);
@@ -40,7 +39,7 @@ section { padding-bottom: 128px; }
 h1, h2, h3 { font-family: var(--display); font-weight: 800; }
 h2 { font-size: 54px; line-height: 1.06; letter-spacing: -.022em; }
 .duo { color: var(--gray); }
-.duo b { display: block; font-weight: inherit; color: var(--blue); }
+.duo b { display: block; font-weight: inherit; color: var(--pomegranate); }
 
 .button { display: inline-flex; align-items: center; gap: 12px; padding: 15px 22px; border-radius: 16px; background: #333; color: #fff; font-size: 17px; font-weight: 700; line-height: 1; text-decoration: none; white-space: nowrap; transition: background .2s; }
 .button:hover { background: var(--pomegranate); }
@@ -99,7 +98,7 @@ a:hover > .arrow, a:hover .note .arrow { transform: translateX(5px); }
 .scene { flex: none; aspect-ratio: 486 / 384; margin: 14px 14px 0; overflow: hidden; border-radius: 18px; }
 .scene svg { width: 100%; height: auto; }
 .scene img { width: 100%; height: 100%; object-fit: cover; object-position: 3.5% 100%; }
-.teddyhub { background: #1F6B64; }
+.teddybrain { background: #1F6B64; }
 .tldw { background: #FBDDB6; }
 .train { background: #2C46C8; }
 .about-it { display: flex; flex: 1; flex-direction: column; padding: 26px 28px 28px; }
@@ -215,7 +214,7 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
 .text .toc ol { display: block; padding: 0; list-style: none; }
 .text ol { padding-left: 26px; list-style: decimal; }
 .text ul:not(.tags) li { position: relative; padding-left: 36px; }
-.text ul:not(.tags) li::before { content: ""; position: absolute; left: 0; top: .42em; width: 20px; height: 18px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 18'%3E%3Cpath d='M2 9H16M10.5 3L16.5 9L10.5 15' fill='none' stroke='%23D6174B' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat; }
+.text ul:not(.tags) li::before { content: ""; position: absolute; left: 0; top: .42em; width: 20px; height: 18px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 18'%3E%3Cpath d='M2 9H16M10.5 3L16.5 9L10.5 15' fill='none' stroke='%23D92757' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat; }
 .text a { text-decoration-color: var(--pomegranate); text-decoration-thickness: 2px; text-underline-offset: .18em; }
 .text a:hover { text-decoration-color: var(--ink); }
 .text strong { color: var(--ink); }
@@ -251,7 +250,7 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
 .toc ol { columns: 2; column-gap: 40px; }
 .text .toc li { break-inside: avoid; padding: 5px 0; font-size: 18.5px; line-height: 1.4; }
 .toc a { text-decoration: none; }
-.toc a:hover { color: var(--blue); }
+.toc a:hover { color: var(--pomegranate); }
 .next h2, .more h2 { font-size: 46px; }
 .next h2 b { display: inline; }
 .next .rows { margin-top: 36px; }
@@ -262,7 +261,7 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
 .topics .white { padding: 28px 30px 30px; }
 .topics h2 { font-size: 30px; line-height: 1.1; letter-spacing: -.015em; }
 .topics h2 a { text-decoration: none; }
-.topics h2 a:hover { color: var(--blue); }
+.topics h2 a:hover { color: var(--pomegranate); }
 .topics p { margin-top: 6px; color: var(--soft); font-size: 17px; }
 .topics ul { display: grid; gap: 10px; margin-top: 16px; }
 .topics ul a { display: inline-block; font-size: 18px; line-height: 1.4; text-decoration-color: var(--pomegranate); text-decoration-thickness: 2px; text-underline-offset: .18em; text-wrap: balance; }
