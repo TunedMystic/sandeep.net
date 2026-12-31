@@ -37,7 +37,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #21344F; outline-off
 .wide { max-width: 1280px; margin: 0 auto; padding: 0 64px; }
 section { padding-bottom: 128px; }
 h1, h2, h3 { font-family: var(--display); font-weight: 800; }
-h2 { font-size: 54px; line-height: 1.06; letter-spacing: -.022em; }
+h2 { font-size: min(54px, 4.7vw); line-height: 1.06; letter-spacing: -.022em; }
 .duo { color: var(--gray); }
 .duo b { display: block; font-weight: inherit; color: var(--pomegranate); }
 
@@ -65,15 +65,17 @@ a:hover > .arrow, a:hover .note .arrow { transform: translateX(5px); }
 .menu[open] .close { display: inline; }
 
 /* ---- Homepage: opening ---- */
-.hero { position: relative; height: 500px; padding-top: 96px; }
-.hero h1 { font-size: 72px; line-height: 1; letter-spacing: -.02em; white-space: nowrap; }
-.lead { max-width: 18.6em; margin-top: 24px; font-size: 31px; line-height: 1.42; letter-spacing: -.015em; }
+/* Words on the left, cards on the right. Below 1280px it all shrinks together: --k is 1px at full size.
+   On phones the words sit above the cards instead, all centered. */
+.hero { --k: min(1px, (100vw - 128px) / 1152); position: relative; height: calc(500 * var(--k)); padding-top: calc(96 * var(--k)); }
+.hero h1 { font-size: calc(72 * var(--k)); line-height: 1; letter-spacing: -.02em; white-space: nowrap; }
+.lead { max-width: 18.6em; margin-top: calc(24 * var(--k)); font-size: max(19px, 31 * var(--k)); line-height: 1.42; letter-spacing: -.015em; }
 .lead a { font-weight: 700; text-decoration-color: var(--pomegranate); text-decoration-thickness: 3px; text-underline-offset: .2em; white-space: nowrap; }
 .lead a:hover { text-decoration-color: var(--ink); }
 
 /* Two cards that float in a small circle and open a little when you point at them.
    Only .spot reacts to the mouse, so the text next to the cards stays selectable. */
-.cards { position: absolute; right: 16px; top: 20px; width: min(560px, calc(100% - 592px)); aspect-ratio: 780 / 560; pointer-events: none; }
+.cards { position: absolute; right: 16px; top: calc(20 * var(--k)); width: calc(560 * var(--k)); aspect-ratio: 780 / 560; pointer-events: none; }
 .spot { position: absolute; inset: 3% 6% 6% 9%; pointer-events: auto; }
 .side, .side > div { position: relative; height: 100%; }
 .side { animation: side 5s var(--drift) infinite alternate; }
@@ -168,7 +170,7 @@ a .note { color: var(--ink) !important; font-weight: 700; }
 .ending { overflow: hidden; color: #fff; background: var(--night) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 200' preserveAspectRatio='none'%3E%3Cg transform='translate(1440 0) scale(-1 1)'%3E%3Cpath fill='%232E2F63' d='M0 92C200 32 420 20 660 74C880 124 1060 104 1240 58C1330 36 1400 38 1440 48V200H0Z'/%3E%3Cpath fill='%231D1E42' d='M0 146C260 98 520 106 780 142C1020 174 1240 148 1440 112V200H0Z'/%3E%3C/g%3E%3C/svg%3E") no-repeat 50% 100% / 100% 100px; }
 .ending .wide { display: grid; grid-template-columns: 1fr 400px; align-items: center; height: 500px; }
 .ending .wide > div:first-child { padding-bottom: 24px; }
-.ending h2 { font-size: 60px; }
+.ending h2 { font-size: min(60px, 5.2vw); }
 .ending p { max-width: 25em; margin: 16px 0 28px; color: #D5D8F5; font-size: 23px; line-height: 1.45; text-wrap: pretty; }
 .done { position: relative; top: 40px; align-self: start; width: 400px; margin-top: 72px; }
 .done svg { width: 100%; height: auto; overflow: visible; transform-origin: 50% 100%; transition: transform 1.4s var(--settle); }
@@ -275,8 +277,6 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
 .lost .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; margin-top: 32px; }
 
 @media (max-width: 1100px) {
-  .hero { height: auto; padding: 30px 0 60px; }
-  .hero .cards { position: relative; right: auto; top: auto; width: min(640px, 100%); margin-top: 36px; }
   .products { gap: 16px; }
   .scene { margin: 10px 10px 0; }
   .about-it { padding: 20px 20px 22px; }
@@ -314,6 +314,24 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
   .lost { grid-template-columns: 1fr 380px; }
 }
 
+/* Small tablets and narrow windows: the same layout, with less padding inside. */
+@media (max-width: 920px) {
+  .pairs { gap: 56px 32px; padding: 0 64px; }
+  .keys > div { max-width: 100%; padding: 16px 18px 8px; }
+  .keys p { font-size: 19px; }
+  .rows a { column-gap: 20px; padding: 16px 22px 16px 16px; }
+  .rows img { width: 112px; height: 84px; margin: 0; }
+  .rows h3 { font-size: 22px; }
+  .rows p, .rows time { font-size: 16px; }
+  .words { padding: 12px 22px; }
+  .words h3 { font-size: 30px; }
+  .words p { font-size: 17.5px; }
+  .ending .wide { grid-template-columns: 1fr 310px; height: 440px; }
+  .ending p { font-size: 20px; }
+  .done { width: 320px; }
+  .columns { grid-template-columns: 1fr 130px 130px; gap: 28px; }
+}
+
 @media (max-width: 760px) {
   .wide { padding: 0 16px; }
   section { padding-bottom: 84px; }
@@ -324,9 +342,9 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
   .menu { display: block; }
   .menu nav { position: absolute; left: 0; right: 0; top: calc(100% - 10px); z-index: 5; display: grid; padding: 10px 24px; border: 2px solid var(--line); border-radius: 22px; background: #fff; box-shadow: 0 16px 32px -14px rgba(58, 42, 28, .25); }
   .top .menu a { padding: 17px 0; font-size: 25px; letter-spacing: -.01em; text-transform: none; }
-  .hero { margin: 0 -16px; padding: 30px 16px 40px; overflow-x: clip; text-align: center; }
+  .hero { height: auto; margin: 0 -16px; padding: 30px 16px 40px; overflow-x: clip; text-align: center; }
   /* The cards are wider than the text and centered on the screen. The shine keeps its size. */
-  .hero .cards { left: 50%; width: min(114%, 640px); translate: -53.4% 0; }
+  .hero .cards { position: relative; right: auto; top: auto; left: 50%; width: min(114%, 640px); margin-top: 36px; translate: -53.4% 0; }
   .hero .shine { transform: scale(.85); transform-box: fill-box; transform-origin: 0 100%; }
   .hero h1 { font-size: 42px; }
   .lead { margin: 18px auto 0; font-size: 21px; text-wrap: balance; }
@@ -357,7 +375,7 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
   .signs { gap: 14px; margin-bottom: 44px; font-size: 28px; }
   .signs p { padding: 13px 24px; border-width: 5px; border-radius: 18px; }
   .keys { margin: 80px 0 48px; }
-  .keys > div { padding: 16px 18px 8px; }
+  .keys > div { max-width: calc(100% - 40px); padding: 16px 18px 8px; }
   .keys p { font-size: 19px; }
   .head { flex-direction: column; align-items: flex-start; gap: 14px; }
   /* The homepage headings are centered under the centered opening. Other pages start on the left. */
@@ -419,6 +437,8 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
   .hero h1 { font-size: 34px; }
   .top > .button { gap: 9px; padding: 15px 13px; font-size: 16px; }
   h2 { font-size: 33px; }
+  .keys p { gap: 8px; font-size: 15.5px; }
+  .keys p svg { width: 34px; height: 34px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
