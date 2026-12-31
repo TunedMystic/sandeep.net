@@ -156,8 +156,7 @@ a .note { color: var(--ink) !important; font-weight: 700; }
 .head { display: flex; justify-content: space-between; align-items: last baseline; gap: 20px; }
 .rows { display: grid; gap: 22px; margin-top: 40px; }
 .rows a { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; column-gap: 30px; min-height: 136px; padding: 0 34px 0 24px; border: 2px solid var(--line); border-radius: 26px; background: #fff; text-decoration: none; transition: transform .2s; }
-.rows img { width: 138px; height: 104px; margin: -12px 0; border: 5px solid var(--ink); border-radius: 16px; background: var(--ink); object-fit: cover; object-position: 50% 20%; transform: rotate(-4deg); transition: transform .25s; }
-.rows li:nth-child(even) img { transform: rotate(3deg); }
+.rows img { width: 138px; height: 104px; margin: -12px 0; border: 5px solid var(--ink); border-radius: 16px; background: var(--ink); object-fit: cover; object-position: 50% 20%; transition: transform .25s; }
 .rows h3 { font-size: 31px; line-height: 1.12; letter-spacing: -.015em; text-wrap: balance; }
 .rows p { margin-top: 5px; color: #3A3D52; font-size: 19px; line-height: 1.4; }
 .rows time { color: #3A3D52; font-size: 18px; }
@@ -199,13 +198,13 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
 .when { display: flex; gap: 10px; margin-top: 22px; color: var(--soft); }
 .opening.with-photo { display: grid; grid-template-columns: 1fr 452px; gap: 72px; align-items: center; padding-bottom: 92px; }
 .shot { justify-self: end; width: 430px; text-align: center; }
-.shot img { width: 100%; height: auto; aspect-ratio: 4 / 3; border: 6px solid var(--ink); border-radius: 28px; background: var(--ink); object-fit: cover; transform: rotate(2.5deg); }
+.shot img { width: 100%; height: auto; aspect-ratio: 4 / 3; border: 6px solid var(--ink); border-radius: 28px; background: var(--ink); object-fit: cover; }
 .shot figcaption { margin-top: 26px; color: var(--gray); font-size: 15px; }
 
 /* ---- A post ---- */
 .text { max-width: 920px; margin: 0 auto 128px; padding: 68px 104px 64px; border: 2px solid var(--line); border-radius: 28px; background: #fff; color: var(--text); font-size: 21px; line-height: 1.62; }
 .text > *, .ask > * { max-width: 34em; }
-.text p, .text li { text-wrap: pretty; }
+/* No text-wrap: pretty in posts: on iPhones it ends every line early and leaves a gap on the right. */
 .text > * + * { margin-top: 18px; }
 .text > p:first-child, .toc + p { color: var(--ink); font-size: 25px; line-height: 1.5; }
 .text h2 { margin: 52px 0 14px; color: var(--ink); font-size: 34px; line-height: 1.12; letter-spacing: -.018em; scroll-margin-top: 24px; }
@@ -309,14 +308,14 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
   .intro { font-size: 20px; }
   .opening.with-photo { grid-template-columns: 1fr 320px; gap: 40px; }
   .shot { width: 310px; }
-  .text { padding: 48px 64px 50px; }
+  .text { max-width: 846px; padding: 48px 64px 50px; }
   .text .ask { margin-inline: -28px; padding: 28px 28px 30px; }
   .topics { grid-template-columns: 1fr 1fr; gap: 16px; }
   .lost { grid-template-columns: 1fr 380px; }
 }
 
 @media (max-width: 760px) {
-  .wide { padding: 0 22px; }
+  .wide { padding: 0 16px; }
   section { padding-bottom: 84px; }
   h2 { font-size: 38px; }
   .top { gap: 10px; padding: 22px 0; }
@@ -325,10 +324,12 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
   .menu { display: block; }
   .menu nav { position: absolute; left: 0; right: 0; top: calc(100% - 10px); z-index: 5; display: grid; padding: 10px 24px; border: 2px solid var(--line); border-radius: 22px; background: #fff; box-shadow: 0 16px 32px -14px rgba(58, 42, 28, .25); }
   .top .menu a { padding: 17px 0; font-size: 25px; letter-spacing: -.01em; text-transform: none; }
-  .hero { padding-bottom: 40px; }
+  .hero { margin: 0 -16px; padding: 30px 16px 40px; overflow-x: clip; text-align: center; }
+  /* The cards are wider than the text and centered on the screen. The shine keeps its size. */
+  .hero .cards { left: 50%; width: min(114%, 640px); translate: -53.4% 0; }
+  .hero .shine { transform: scale(.85); transform-box: fill-box; transform-origin: 0 100%; }
   .hero h1 { font-size: 42px; }
-  .lead { font-size: 21px; }
-  .lead a { white-space: normal; }
+  .lead { margin: 18px auto 0; font-size: 21px; text-wrap: balance; }
   .white { border-radius: 22px; }
   .products { grid-template-columns: 1fr; margin-top: 26px; }
   .scene { border-radius: 15px; }
@@ -359,6 +360,9 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
   .keys > div { padding: 16px 18px 8px; }
   .keys p { font-size: 19px; }
   .head { flex-direction: column; align-items: flex-start; gap: 14px; }
+  /* The homepage headings are centered under the centered opening. Other pages start on the left. */
+  #made > h2, #about > h2, #writing h2.duo { text-align: center; }
+  #writing .head { align-items: center; }
   .rows { gap: 16px; margin-top: 26px; }
   .rows a { grid-template-columns: 78px 1fr; column-gap: 16px; min-height: 0; padding: 16px 14px; border-radius: 18px; }
   .rows img { grid-row: 1 / 3; width: 78px; height: 78px; margin: 0; border-width: 4px; border-radius: 13px; }
@@ -366,10 +370,10 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
   .rows p, .rows .arrow { display: none; }
   .rows time { align-self: start; padding-top: 4px; font-size: 16px; }
   .ending { background-size: 100% 116px; }
-  .ending .wide { display: block; height: auto; padding-top: 52px; }
+  .ending .wide { display: block; height: auto; padding-top: 52px; text-align: center; }
   .ending .wide > div:first-child { padding-bottom: 0; }
   .ending h2 { font-size: 40px; }
-  .ending p { font-size: 20px; }
+  .ending p { margin-inline: auto; font-size: 20px; text-wrap: balance; }
   .done { top: 0; width: 270px; margin: 26px auto -90px; }
   footer { padding: 52px 0 32px; }
   .columns { grid-template-columns: 1fr 1fr; gap: 40px 20px; }
@@ -382,24 +386,29 @@ a.back:hover > .arrow { transform: scaleX(-1) translateX(5px); }
   .intro { margin-top: 16px; font-size: 19px; }
   .when { margin-top: 16px; font-size: 17px; }
   .opening.with-photo { grid-template-columns: 1fr; gap: 38px; padding-bottom: 52px; }
-  .shot { justify-self: center; width: calc(100% - 12px); }
-  .shot img { border-width: 5px; border-radius: 24px; transform: rotate(1.5deg); }
+  .with-photo h1 { font-size: 30px; line-height: 1.12; }
+  .shot { width: 100%; }
+  .shot img { border-width: 5px; border-radius: 24px; }
   .shot figcaption { margin-top: 20px; }
-  .text { margin-bottom: 76px; padding: 28px 22px 30px; border-radius: 22px; font-size: 18.5px; line-height: 1.6; }
-  .text > p:first-child, .toc + p { font-size: 20.5px; }
+  /* 12px out, then 10px of padding and the 2px border: the words line up with the title above.
+     On wider screens the padding grows the same on both sides, and the words always fill the box. */
+  .text { margin: 0 -12px 76px; padding: 26px calc(10px + max(0px, (100% - 640px) / 2)) 28px; border-radius: 22px; font-size: 17.5px; line-height: 1.6; }
+  .text > *, .ask > * { max-width: none; }
+  .text > p:first-child, .toc + p { font-size: 19.5px; }
   .toc ol { columns: 1; }
   .text .toc { margin-bottom: 26px; padding-bottom: 22px; }
-  .text .toc h2 { margin: 0 0 8px; font-size: 22px; }
+  .text .toc h2 { margin: 0 0 8px; font-size: 21px; }
   .text .toc li { font-size: 17.5px; }
-  .text h2 { margin: 42px 0 12px; font-size: 28px; }
-  .text h3 { margin-top: 28px; font-size: 21.5px; }
-  .text pre { margin-inline: -12px; padding: 18px; }
-  .text .highlight pre { margin-inline: -12px; }
-  .text .ask { margin: 42px -10px 0; padding: 26px 14px 28px 10px; border-radius: 16px; }
+  .text h2 { margin: 38px 0 10px; font-size: 24px; text-wrap: balance; }
+  .text h3 { margin-top: 26px; font-size: 20px; }
+  .text pre { margin-inline: -6px; padding: 16px 14px; }
+  .text .highlight pre { margin-inline: -6px; }
+  .text .ask { margin: 42px -6px 0; padding: 26px 14px 28px; border-radius: 16px; }
   .text .ask h2 { margin-top: 0; }
   .text ul:not(.tags) li { padding-left: 32px; }
   .next { padding-bottom: 80px; }
-  .next h2, .more h2 { font-size: 34px; }
+  .next h2 { font-size: 28px; }
+  .more h2 { font-size: 34px; }
   .next .rows { margin-top: 24px; }
   .topics { grid-template-columns: 1fr; }
   .topics .white { padding: 24px 24px 26px; }
